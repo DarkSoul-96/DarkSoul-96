@@ -18,6 +18,8 @@ and review. I do not claim to have hand-written code that I did not write.
   a tiny, dependency-free Python tool to clean and normalize Arabic text.
 - [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) —
   a tiny local Python tool that estimates password strength without sending it anywhere.
+- [learn-programming-arabic](https://github.com/DarkSoul-96/learn-programming-arabic) —
+  a free step-by-step programming roadmap for Arabic speakers.
 - [ai-greatness-and-cautions](https://github.com/DarkSoul-96/ai-greatness-and-cautions) —
   الذكاء الاصطناعي، عظمته ومحاذيره | AI, its greatness and its cautions.
 
