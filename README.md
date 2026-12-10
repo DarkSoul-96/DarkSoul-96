@@ -14,6 +14,8 @@ and review. I do not claim to have hand-written code that I did not write.
 
 ## Projects | المشاريع
 
+- [duplicate-file-finder](https://github.com/DarkSoul-96/duplicate-file-finder) —
+  a read-only Python tool that finds duplicate files by content hash.
 - [arabic-text-cleaner](https://github.com/DarkSoul-96/arabic-text-cleaner) —
   a tiny, dependency-free Python tool to clean and normalize Arabic text.
 - [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) —
