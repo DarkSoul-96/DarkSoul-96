@@ -14,6 +14,12 @@ and review. I do not claim to have hand-written code that I did not write.
 
 ## Projects | المشاريع
 
+- [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) —
+  a lightweight Python scanner that finds accidentally committed secrets.
+- [arabic-number-words](https://github.com/DarkSoul-96/arabic-number-words) —
+  converts integers into Arabic words (تفقيط الأرقام بالعربية), zero to billions.
+- [llm-cost-calculator](https://github.com/DarkSoul-96/llm-cost-calculator) —
+  estimates LLM API costs from token usage, with monthly projections.
 - [duplicate-file-finder](https://github.com/DarkSoul-96/duplicate-file-finder) —
   a read-only Python tool that finds duplicate files by content hash.
 - [arabic-text-cleaner](https://github.com/DarkSoul-96/arabic-text-cleaner) —
