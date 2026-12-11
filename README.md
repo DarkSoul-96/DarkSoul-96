@@ -14,6 +14,8 @@ and review. I do not claim to have hand-written code that I did not write.
 
 ## Projects | المشاريع
 
+- [csv-profiler-lite](https://github.com/DarkSoul-96/csv-profiler-lite) —
+  profiles a CSV file: types, missing values, duplicates, numeric stats.
 - [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) —
   a lightweight Python scanner that finds accidentally committed secrets.
 - [arabic-number-words](https://github.com/DarkSoul-96/arabic-number-words) —
