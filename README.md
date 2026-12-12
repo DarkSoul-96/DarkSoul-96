@@ -14,6 +14,8 @@ and review. I do not claim to have hand-written code that I did not write.
 
 ## Projects | المشاريع
 
+- [env-example-generator](https://github.com/DarkSoul-96/env-example-generator) —
+  a safe .env.example from your real .env: values never copied, comments kept.
 - [csv-profiler-lite](https://github.com/DarkSoul-96/csv-profiler-lite) —
   profiles a CSV file: types, missing values, duplicates, numeric stats.
 - [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) —
