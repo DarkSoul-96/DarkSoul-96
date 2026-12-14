@@ -14,6 +14,8 @@ and review. I do not claim to have hand-written code that I did not write.
 
 ## Projects | المشاريع
 
+- [log-redactor](https://github.com/DarkSoul-96/log-redactor) —
+  share a log without leaking secrets: redacts emails, IPs, tokens, cards.
 - [spot-phishing-urls](https://github.com/DarkSoul-96/spot-phishing-urls) —
   check a suspicious link without opening it: offline phishing-signal score.
 - [env-example-generator](https://github.com/DarkSoul-96/env-example-generator) —
