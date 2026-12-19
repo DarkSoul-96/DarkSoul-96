@@ -14,6 +14,7 @@
 | [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) | Find accidentally committed secrets before someone else does |
 | [env-example-generator](https://github.com/DarkSoul-96/env-example-generator) | A safe `.env.example` from your real `.env` — values never copied, comments kept |
 | [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) | Estimate password strength locally — nothing is sent anywhere |
+| [subnet-calculator-cli](https://github.com/DarkSoul-96/subnet-calculator-cli) | Network, broadcast & usable hosts from any IP/CIDR — offline, EN/AR |
 
 ## 🐍 Python utilities | أدوات بايثون
 
