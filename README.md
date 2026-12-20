@@ -24,6 +24,7 @@
 | [csv-profiler-lite](https://github.com/DarkSoul-96/csv-profiler-lite) | Profile a CSV: types, missing values, duplicates, numeric stats |
 | [duplicate-file-finder](https://github.com/DarkSoul-96/duplicate-file-finder) | Find duplicate files by content hash (read-only) |
 | [llm-cost-calculator](https://github.com/DarkSoul-96/llm-cost-calculator) | Estimate LLM API costs from token usage, with monthly projections |
+| [cron-explainer](https://github.com/DarkSoul-96/cron-explainer) | Understand any cron schedule in seconds — plain English & Arabic, offline |
 
 ## 🌙 Arabic | بالعربية
 
@@ -36,7 +37,7 @@
 
 ## 📚 Curated learning resources | مصادر تعلم منسّقة
 
-Excellent free projects by other people, linked to their original authors: [roadmap.sh](https://roadmap.sh) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [MDN](https://developer.mozilla.org) · [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) · [CS50](https://cs50.harvard.edu/x/) · [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries). Star the originals — credit belongs to them.
+My hand-picked map: **[curated-learning-resources](https://github.com/DarkSoul-96/curated-learning-resources)** — excellent free projects by other people, linked to their original authors: [roadmap.sh](https://roadmap.sh) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [MDN](https://developer.mozilla.org) · [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) · [CS50](https://cs50.harvard.edu/x/) · [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries). Star the originals — credit belongs to them.
 
 Every tool here is dependency-free Python with tests and a bilingual README — clone, run, done.
 
