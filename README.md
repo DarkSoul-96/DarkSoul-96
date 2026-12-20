@@ -3,7 +3,7 @@
 **Useful, offline-first tools for security, Python, and Arabic speakers.**
 **أدوات مفيدة تشتغل أوفلاين، للأمان وبايثون والناطقين بالعربية.**
 
-📍 Dubai, UAE · 🎓 [Dark Code on YouTube](https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g) — Python, Web, Cybersecurity, AI & UX lessons
+📍 Dubai, UAE · 🌐 [darksoul-96.github.io](https://darksoul-96.github.io/) · 🎓 [Dark Code on YouTube](https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g) — Python, Web, Cybersecurity, AI & UX lessons
 
 ## 🔐 Security tools | أدوات أمان
 
@@ -14,8 +14,6 @@
 | [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) | Find accidentally committed secrets before someone else does |
 | [env-example-generator](https://github.com/DarkSoul-96/env-example-generator) | A safe `.env.example` from your real `.env` — values never copied, comments kept |
 | [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) | Estimate password strength locally — nothing is sent anywhere |
-| [subnet-calculator-cli](https://github.com/DarkSoul-96/subnet-calculator-cli) | Network, broadcast & usable hosts from any IP/CIDR — offline, EN/AR |
-| [jwt-decoder-offline](https://github.com/DarkSoul-96/jwt-decoder-offline) | Decode any JWT locally — header, claims, expiry & warnings, never pasted online |
 
 ## 🐍 Python utilities | أدوات بايثون
 
@@ -43,8 +41,3 @@ and review. I do not claim to have hand-written code that I did not write.
 
 المشاريع هنا اتعملت بمساعدة الذكاء الاصطناعي واتنشرت تحت إشرافي ومراجعتي،
 ومش بدّعي إني كتبت بإيدي كود ما كتبتوش.
-
----
-
-If a tool saved you time, a ⭐ helps other people find it — and an issue or PR helps make it better.
-لو أداة نفعتك، نجمة تساعد غيرك يوصلها، وفتح Issue أو PR يساعدنا نطوّرها.
