@@ -13,6 +13,8 @@
 | [spot-phishing-urls](https://github.com/DarkSoul-96/spot-phishing-urls) | Check a suspicious link **without opening it** — offline phishing-signal score |
 | [secret-scanner-lite](https://github.com/DarkSoul-96/secret-scanner-lite) | Find accidentally committed secrets before someone else does |
 | [env-example-generator](https://github.com/DarkSoul-96/env-example-generator) | A safe `.env.example` from your real `.env` — values never copied, comments kept |
+| [jwt-decoder-offline](https://github.com/DarkSoul-96/jwt-decoder-offline) | Decode any JWT locally — header, claims, expiry & warnings, never pasted online |
+| [subnet-calculator-cli](https://github.com/DarkSoul-96/subnet-calculator-cli) | Network, broadcast & usable hosts from any IP/CIDR — offline, EN/AR |
 | [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) | Estimate password strength locally — nothing is sent anywhere |
 
 ## 🐍 Python utilities | أدوات بايثون
@@ -31,6 +33,10 @@
 | [arabic-text-cleaner](https://github.com/DarkSoul-96/arabic-text-cleaner) | تنظيف وتطبيع النص العربي — tiny, dependency-free |
 | [arabic-number-words](https://github.com/DarkSoul-96/arabic-number-words) | تفقيط الأرقام بالعربية — integers to Arabic words, zero to billions |
 | [ai-greatness-and-cautions](https://github.com/DarkSoul-96/ai-greatness-and-cautions) | الذكاء الاصطناعي، عظمته ومحاذيره |
+
+## 📚 Curated learning resources | مصادر تعلم منسّقة
+
+Excellent free projects by other people, linked to their original authors: [roadmap.sh](https://roadmap.sh) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [MDN](https://developer.mozilla.org) · [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) · [CS50](https://cs50.harvard.edu/x/) · [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries). Star the originals — credit belongs to them.
 
 Every tool here is dependency-free Python with tests and a bilingual README — clone, run, done.
 
