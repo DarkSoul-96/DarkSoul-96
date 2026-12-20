@@ -25,6 +25,9 @@
 | [duplicate-file-finder](https://github.com/DarkSoul-96/duplicate-file-finder) | Find duplicate files by content hash (read-only) |
 | [llm-cost-calculator](https://github.com/DarkSoul-96/llm-cost-calculator) | Estimate LLM API costs from token usage, with monthly projections |
 | [cron-explainer](https://github.com/DarkSoul-96/cron-explainer) | Understand any cron schedule in seconds — plain English & Arabic, offline |
+| [chmod-calculator](https://github.com/DarkSoul-96/chmod-calculator) | Convert 755 ↔ rwxr-xr-x with EN/AR explanation, offline |
+| [json-toolkit-offline](https://github.com/DarkSoul-96/json-toolkit-offline) | Format, check & query JSON locally — never paste it online |
+| [timestamp-converter-offline](https://github.com/DarkSoul-96/timestamp-converter-offline) | Unix time ↔ human time, UTC/Dubai/Egypt, offline |
 
 ## 🌙 Arabic | بالعربية
 
