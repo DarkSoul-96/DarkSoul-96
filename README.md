@@ -43,3 +43,8 @@ and review. I do not claim to have hand-written code that I did not write.
 
 المشاريع هنا اتعملت بمساعدة الذكاء الاصطناعي واتنشرت تحت إشرافي ومراجعتي،
 ومش بدّعي إني كتبت بإيدي كود ما كتبتوش.
+
+---
+
+If a tool saved you time, a ⭐ helps other people find it — and an issue or PR helps make it better.
+لو أداة نفعتك، نجمة تساعد غيرك يوصلها، وفتح Issue أو PR يساعدنا نطوّرها.
