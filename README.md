@@ -1,5 +1,7 @@
 <p align="center"><img src="https://darksoul-96.github.io/dark-soul-thumb.svg" width="140" alt="Mohamed — Dark Soul"></p>
 
+<p align="center"><img src="https://darksoul-96.github.io/dark-soul-generated.svg" width="72" alt="Dark Soul emblem"></p>
+
 # Dark Soul
 
 **Useful, offline-first tools for security, Python, and Arabic speakers.**
