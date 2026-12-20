@@ -1,4 +1,4 @@
-<p align="center"><img src="https://darksoul-96.github.io/dark-soul-thumb.svg?v=20261220" width="160" alt="Mohamed — Dark Soul"></p>
+<p align="center"><img src="https://darksoul-96.github.io/dark-soul-thumb.svg?v=20261220b" width="160" alt="Dark Soul"></p>
 
 # Dark Soul
 
