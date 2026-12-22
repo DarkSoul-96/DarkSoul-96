@@ -29,6 +29,7 @@
 | [cron-explainer](https://github.com/DarkSoul-96/cron-explainer) | Understand any cron schedule in seconds — plain English & Arabic, offline |
 | [chmod-calculator](https://github.com/DarkSoul-96/chmod-calculator) | Convert 755 ↔ rwxr-xr-x with EN/AR explanation, offline |
 | [json-toolkit-offline](https://github.com/DarkSoul-96/json-toolkit-offline) | Format, check & query JSON locally — never paste it online |
+| [regex-tester-offline](https://github.com/DarkSoul-96/regex-tester-offline) | Test regex locally — matches, groups & replace preview, never paste private text online |
 | [timestamp-converter-offline](https://github.com/DarkSoul-96/timestamp-converter-offline) | Unix time ↔ human time, UTC/Dubai/Egypt, offline |
 
 ## 🌙 Arabic | بالعربية
