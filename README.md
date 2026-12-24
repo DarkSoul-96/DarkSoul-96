@@ -18,6 +18,8 @@
 | [jwt-decoder-offline](https://github.com/DarkSoul-96/jwt-decoder-offline) | Decode any JWT locally — header, claims, expiry & warnings, never pasted online |
 | [subnet-calculator-cli](https://github.com/DarkSoul-96/subnet-calculator-cli) | Network, broadcast & usable hosts from any IP/CIDR — offline, EN/AR |
 | [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) | Estimate password strength locally — nothing is sent anywhere |
+| [hash-identifier-offline](https://github.com/DarkSoul-96/hash-identifier-offline) | What kind of hash is this? MD5, SHA-256, bcrypt & more — identified locally, EN/AR |
+| [http-header-checker-offline](https://github.com/DarkSoul-96/http-header-checker-offline) | Which security headers is your site missing? Score saved headers 0–100, offline, EN/AR |
 
 ## 🐍 Python utilities | أدوات بايثون
 
