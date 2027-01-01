@@ -20,6 +20,12 @@
 | [password-strength-checker](https://github.com/DarkSoul-96/password-strength-checker) | Estimate password strength locally — nothing is sent anywhere |
 | [hash-identifier-offline](https://github.com/DarkSoul-96/hash-identifier-offline) | What kind of hash is this? MD5, SHA-256, bcrypt & more — identified locally, EN/AR |
 | [http-header-checker-offline](https://github.com/DarkSoul-96/http-header-checker-offline) | Which security headers is your site missing? Score saved headers 0–100, offline, EN/AR |
+| [totp-generator-offline](https://github.com/DarkSoul-96/totp-generator-offline) | Generate your 2FA codes locally — the secret never leaves your machine, EN/AR |
+| [exif-stripper-offline](https://github.com/DarkSoul-96/exif-stripper-offline) | Remove GPS/EXIF location data from photos before sharing, offline, EN/AR |
+| [file-hash-checker-offline](https://github.com/DarkSoul-96/file-hash-checker-offline) | Verify that download is genuine — MD5/SHA-256 checksum locally, never uploaded, EN/AR |
+| [strong-password-generator-offline](https://github.com/DarkSoul-96/strong-password-generator-offline) | Generate strong passwords locally with an honest strength estimate in bits, EN/AR |
+| [url-tracking-cleaner-offline](https://github.com/DarkSoul-96/url-tracking-cleaner-offline) | Share the link, not the tracking — strip `utm_*`, `fbclid`, `gclid` offline, EN/AR |
+| [iban-validator-offline](https://github.com/DarkSoul-96/iban-validator-offline) | Catch a mistyped IBAN before you send money — structure + mod-97 checksum, offline, EN/AR |
 
 ## 🐍 Python utilities | أدوات بايثون
 
@@ -33,6 +39,7 @@
 | [json-toolkit-offline](https://github.com/DarkSoul-96/json-toolkit-offline) | Format, check & query JSON locally — never paste it online |
 | [regex-tester-offline](https://github.com/DarkSoul-96/regex-tester-offline) | Test regex locally — matches, groups & replace preview, never paste private text online |
 | [timestamp-converter-offline](https://github.com/DarkSoul-96/timestamp-converter-offline) | Unix time ↔ human time, UTC/Dubai/Egypt, offline |
+| [encoding-toolkit-offline](https://github.com/DarkSoul-96/encoding-toolkit-offline) | Decode that Base64/Hex string locally — encode, decode & identify offline, EN/AR |
 
 ## 🌙 Arabic | بالعربية
 
